@@ -1,0 +1,94 @@
+{
+  "spec": "1.0",
+  "source": {
+    "phash": "dummy",
+    "pages": 1,
+    "dcs": "normalized"
+  },
+  "deltas": [
+    {
+      "id": "1",
+      "ts": 1,
+      "page": 0,
+      "op": "replace",
+      "bbox": [
+        0.419,
+        0.8603,
+        0.1813,
+        0.0399
+      ],
+      "content": {
+        "type": "text",
+        "value": "Joe Doe"
+      },
+      "style": {
+        "size": 0.012,
+        "baseline": 0.65,
+        "color": "#000000"
+      }
+    },
+    {
+      "id": "2",
+      "ts": 2,
+      "page": 0,
+      "op": "replace",
+      "bbox": [
+        0.4222,
+        0.8119,
+        0.2184,
+        0.0388
+      ],
+      "content": {
+        "type": "text",
+        "value": "01.01.1990"
+      },
+      "style": {
+        "size": 0.0116,
+        "baseline": 0.65,
+        "color": "#000000"
+      }
+    },
+    {
+      "id": "3",
+      "ts": 3,
+      "page": 0,
+      "op": "replace",
+      "bbox": [
+        0.4198,
+        0.764,
+        0.3296,
+        0.0405
+      ],
+      "content": {
+        "type": "text",
+        "value": "Software Engineer"
+      },
+      "style": {
+        "size": 0.0121,
+        "baseline": 0.65,
+        "color": "#000000"
+      }
+    },
+    {
+      "id": "4",
+      "ts": 4,
+      "page": 0,
+      "op": "replace",
+      "bbox": [
+        0.4295,
+        0.7161,
+        0.2562,
+        0.0399
+      ],
+      "content": {
+        "type": "text",
+        "value": "5000 USD"
+      },
+      "style": {
+        "size": 0.012,
+        "baseline": 0.65,
+        "color": "#000000"
+      }
+    }
+  ]
+}

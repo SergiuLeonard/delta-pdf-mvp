@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+
+# Generated outputs
+output.png
+regenerated*.png
+document.dcp.pdf
+filled_form.dcp.pdf
+delta_generated.json
+
+# OS junk
+.DS_Store
+Thumbs.db
